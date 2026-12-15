@@ -1,0 +1,13 @@
+formalizations:
+  - id: erdos-1033
+    title: "The Butterfly Constant for Triangle Degree Sums"
+    status: complete
+    paper: "../preprints/the-butterfly-constant-for-triangle-degree-sums/paper.pdf"
+    directory: "erdos-1033"
+    entrypoint: "erdos-1033/Erdos1033Proof.lean"
+    toolchain: "leanprover/lean4:v4.36.0"
+    verification:
+      manifest: "erdos-1033/MANIFEST.sha256"
+      command: "bash erdos-1033/verify.sh"
+      full-command: "bash erdos-1033/verify.sh --from-scratch"
+    artifacts: "../ARTIFACTS.md"
